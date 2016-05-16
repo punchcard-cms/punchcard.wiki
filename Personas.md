@@ -1,0 +1,24 @@
+Punchcard CMS User Personas
+---
+
+Stubs for User Personas
+
+## Core Developer
+
+A person who works on the core Punchcard CMS
+
+## Ecosystem Developer (EcoDev)
+
+A person who works on projects inside the Punchcard CMS ecosystem
+
+## Implementor
+
+A person who is responsible for standing up and maintaining a Punchcard instance.
+
+## Administrator (Admin)
+
+A person who is a user of the Punchcard CMS system and has full privileges to complete any tasks which the Punchcard CMS allows to happen within a browser.
+
+## Content Creator
+
+A person who uses Punchcard to enter, edit and delete data. The Content Creator accesses and interacts with Punchcard through a browser and has limited permissions.
