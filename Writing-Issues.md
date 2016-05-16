@@ -71,7 +71,7 @@ A Bug Report is considered _done_ when the described issue no longer manifests i
 
 ## Epics
 
-[Create an Epic](https://github.com/punchcard-cms/punchcard/issues/new?title=Epic%3A%20%7B%7Bneed%7D%7D&body=_As%20a_%20%7B%7Bpersona%7D%7D%20_I%20want_%20%7B%7Bneed%7D%7D%20_so%20that_%20%7B%7Brationale%7D%7D%0A%0A-%20%5B%20%5D%20%7B%7BIssue%20Title%7D%7D%20(%7B%7Burl%20of%20issue%7D%7D)%0A-%20%5B%20%5D%20%7B%7BIssue%20Title%7D%7D%20(%7B%7Burl%20of%20issue%7D%7D)%0A-%20%5B%20%5D%20%7B%7BIssue%20Title%7D%7D%20(%7B%7Burl%20of%20issue%7D%7D))
+[Create an Epic](https://github.com/punchcard-cms/punchcard/issues/new?title=Epic%3A%20%7B%7Bneed%7D%7D&body=_As%20a_%20%7B%7Bpersona%7D%7D%20_I%20want_%20%7B%7Bneed%7D%7D%20_so%20that_%20%7B%7Brationale%7D%7D))
 
 An [epic](https://github.com/punchcard-cms/punchcard/wiki/Label-Style-Guide#epics) is a collection of [user stories](#user-stories) and [team stories](#team-stories) that together track a larger desired outcome change for one or many user personas. Epics should be constructed identically to user stories, with the exception that instead of Gherkin behaviors and Gherkin driven task lists, the task lists should be the titles of tracked user stories with links to said user stories.
 
