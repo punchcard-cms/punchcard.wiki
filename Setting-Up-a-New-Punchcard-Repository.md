@@ -6,6 +6,15 @@
 - Make a `.github` folder
   - Add templates from [Punchcard](https://github.com/punchcard-cms/punchcard/tree/master/.github)
   - Add a `CONTRIBUTING.md` file whose contents mimc the [Punchcard Content Types](https://raw.githubusercontent.com/punchcard-cms/content-types/master/CONTRIBUTING.md) contributing file
+- Add an [EditorConfig](http://editorconfig.org/) file in the root of the repository
+  - Set `root = true`
+  - For all files (`[*]`), set the following:
+    - Set `end_of_line = LF`
+    - Set `indent_style = space`
+    - Set `indent_size = 2`
+    - Set `charset = utf-8`
+    - Set `trim_trailing_whitespace = true`
+    - Set `insert_final_newline = true`
 - Add Git Hooks to follow our commit conventions
   - Run `npm i ghooks punchcard-commit-msg --save-dev`
   - Add `config.ghooks.commit-msg` to `package.json` and set it to `punchcard-commit-msg`
