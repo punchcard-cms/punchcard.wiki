@@ -53,7 +53,7 @@
   - Set `notifications.email` to `false`
 - Run `greenkeeper enable` to set up [Greenkeeper](https://greenkeeper.io/)
 - Set up Travis for CI/CD
-  - Go to [Travis](travis-ci.org) and enable Travis for the repository
+  - Go to [Travis](https://travis-ci.org/) and enable Travis for the repository
   - Configure the [Travis Slack integration](https://slack.com/apps/A0F81FP4N-travis-ci) using the "Encrypting your credentials" setup instructions
   - Add relevant badges to README.md
 - Set up Coveralls for Code Coverage
