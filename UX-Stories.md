@@ -34,7 +34,7 @@
 * - [x] Discuss the locking content on content [#170] (https://github.com/punchcard-cms/punchcard/issues/170)
 * - [x]  How can we can the revision history / conversation not get lost when you make a new revision? [#223] (https://github.com/punchcard-cms/punchcard/issues/223)
 * - [x] What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content? [#170](https://github.com/punchcard-cms/punchcard/issues/170) - needs more stories
-* - [ ] If you create a revision but make no edits - should the save and publish option not be available?
+* - [x] If you create a revision but make no edits - should the save and publish option not be available? - seems to be related to issue [#221] (https://github.com/punchcard-cms/punchcard/issues/221) - where it addresses saving a revision, sending a revision into a workflow or canceling the creation of a revision.
 * - [ ] When you create a new revision, what revision of the content does it use?
 * - [ ] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
 * - [ ] A way to recall a submission for approval 
