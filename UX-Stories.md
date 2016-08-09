@@ -12,7 +12,7 @@
 * - [x] Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
 * - [x] Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149) + [#167](https://github.com/punchcard-cms/punchcard/issues/167)
 * - [x] Request access [#206](https://github.com/punchcard-cms/punchcard/issues/206) + [#207](https://github.com/punchcard-cms/punchcard/issues/207)
-* - [ ] Failed login (no error message)
+* - [x] Failed login (no error message) [#225](https://github.com/punchcard-cms/punchcard/issues/225)
 
 ## Create content - Nick
 * - [ ] Content types list (provide more context and allows users to perform their tasks from this screen. what could the user do here, without having to drill down another level)
@@ -29,6 +29,7 @@
 * - [ ] Content type history
   * What is the order here? Hard to understand what is the "correct" version.
   * Need a way to see the "status" of a piece of content (draft, submitted for approval, approved)
+* - [ ] Need a warning when you leave a page with content you entered that was not “saved”
 
 ## Revisions - Miranda
 * - [x] Discuss the locking content on content [#170] (https://github.com/punchcard-cms/punchcard/issues/170)
