@@ -38,6 +38,7 @@
 * - [ ] When you create a new revision, what revision of the content does it use?
 * - [ ] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
 * - [ ] A way to recall a submission for approval 
+* - [x] Saving a revision [#221] (https://github.com/punchcard-cms/punchcard/issues/221)
 
 ## Approval - Miranda
 * - [ ] The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
