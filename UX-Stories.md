@@ -56,5 +56,4 @@
 * - [x] Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
 * - [ ] Will users from different teams exist in different orgs/groups/depts within the CMS?
 * - [ ] What types of content will users from different teams be able to see? Will all users be able to see everything?
-
-
+* - [ ] Allow users to change their own passwords [#165](https://github.com/punchcard-cms/punchcard/issues/165) - need a new story, but #165 is similar.
