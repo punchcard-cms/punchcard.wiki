@@ -1,7 +1,7 @@
 ## General - Nick
 * - [ ] Wayfinding
   * Let user know they are logged in (display name in header)
-  * Make sure user knows what page/section they are on (breadcrumbs, affordance on main nav)
+  * Make sure user knows what page/section they are on (breadcrumbs, affordance on main nav) [#95](https://github.com/punchcard-cms/punchcard/issues/95)
 * - [ ] Messaging (alerts around content related to user) [#171](https://github.com/punchcard-cms/punchcard/issues/171) + [#172](https://github.com/punchcard-cms/punchcard/issues/172)
 * - [ ] First time user experience (what do I do?)
 * - [ ] Display user name of content creator/editor on all content
