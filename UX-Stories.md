@@ -2,59 +2,59 @@
 * - [ ] Wayfinding
   * Let user know they are logged in (display name in header)
   * Make sure user knows what page/section they are on (breadcrumbs, affordance on main nav)
-* Messaging (alerts around content related to user)
-* First time user experience (what do I do?)
-* Display user name of content creator/editor on all content
-* Date format could be more human readable (Thu Jul 28 2016 20:12)
-* Should we be more specific for the "Date" column? Maybe "Last edited" or something.
+* - [ ] Messaging (alerts around content related to user)
+* - [ ] First time user experience (what do I do?)
+* - [ ] Display user name of content creator/editor on all content
+* - [ ] Date format could be more human readable (Thu Jul 28 2016 20:12)
+* - [ ] Should we be more specific for the "Date" column? Maybe "Last edited" or something.
 
 ## Login - Nick
-* Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
-* Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149)
-* Request access
-* Failed login (no error message)
+* - [ ] Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
+* - [ ] Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149)
+* - [ ] Request access
+* - [ ] Failed login (no error message)
 
 ## Create content - Nick
-* Content types list (provide more context and allows users to perform their tasks from this screen. what could the user do here, without having to drill down another level)
-* Content form
+* - [ ] Content types list (provide more context and allows users to perform their tasks from this screen. what could the user do here, without having to drill down another level)
+* - [ ] Content form
   * What should the hierarchy be on this page? Currently the main form and the sunrise/sunset portion share equal weight. Is that right? What happens with more complex content types.
   * What fields are required? Need some visual affordance.
   * Discuss + explore: Save vs Save and continue (autosave) vs Ready to publish (publish could happen here as well as the revisions list view)
-* What happens to content once it goes into the approval workflow? Does it lock? Can you pull that content back?
-* Where can you see a list of all the content you are currently working on? (dashboard?)
-* Do we need a place to comment for each create/edit of content?
+* - [ ] What happens to content once it goes into the approval workflow? Does it lock? Can you pull that content back?
+* - [ ] Where can you see a list of all the content you are currently working on? (dashboard?)
+* - [ ] Do we need a place to comment for each create/edit of content?
 
 ## Edit content - Nick
-* Content type history
+* - [ ] Content type history
   * What is the order here? Hard to understand what is the "correct" version.
   * Need a way to see the "status" of a piece of content (draft, submitted for approval, approved)
 
 ## Revisions - Miranda
-* Discuss the locking content on content
-* How can we can the revision history / conversation not get lost when you make a new revision?
-* What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content?
-* If you create a revision but make no edits - should the save and publish option not be available?
-* When you create a new revision, what revision of the content does it use?
-* DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
-* A way to recall a submission for approval 
+* - [ ] Discuss the locking content on content
+* - [ ]  How can we can the revision history / conversation not get lost when you make a new revision?
+* - [ ] What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content?
+* - [ ] If you create a revision but make no edits - should the save and publish option not be available?
+* - [ ] When you create a new revision, what revision of the content does it use?
+* - [ ] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
+* - [ ] A way to recall a submission for approval 
 
 ## Approval - Miranda
-* The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
-* Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
-* As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
-* If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
-* Need an approval log or area for approvers to approve and review items
-* Need a way to keep track of comments across revisions
+* - [ ] The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
+* - [ ] Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
+* - [ ] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
+* - [ ] If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
+* - [ ] Need an approval log or area for approvers to approve and review items
+* - [ ] Need a way to keep track of comments across revisions
 
 ## Users - Miranda
-* Send email to new users that are created
-* Edit + Delete current don't work (bug)
-* Users shouldn't be able to edit themselves
-* How are the roles defined & created?
-* How does a user know what role is best for that user? Can we display what each role does?
-* Username of item creator should show up in content list so everyone can see who created what item
-* Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
-* Will users from different teams exist in different orgs/groups/depts within the CMS?
-* What types of content will users from different teams be able to see? Will all users be able to see everything?
+* - [ ] Send email to new users that are created
+* - [ ] Edit + Delete current don't work (bug)
+* - [ ] Users shouldn't be able to edit themselves
+* - [ ] How are the roles defined & created?
+* - [ ] How does a user know what role is best for that user? Can we display what each role does?
+* - [ ] Username of item creator should show up in content list so everyone can see who created what item
+* - [x] Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
+* - [ ] Will users from different teams exist in different orgs/groups/depts within the CMS?
+* - [ ] What types of content will users from different teams be able to see? Will all users be able to see everything?
 
 
