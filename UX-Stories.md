@@ -36,12 +36,12 @@
 * - [x] What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content? [#170](https://github.com/punchcard-cms/punchcard/issues/170) - needs more stories
 * - [x] If you create a revision but make no edits - should the save and publish option not be available? - seems to be related to issue [#221] (https://github.com/punchcard-cms/punchcard/issues/221) - where it addresses saving a revision, sending a revision into a workflow or canceling the creation of a revision.
 * - [ ] When you create a new revision, what revision of the content does it use?
-* - [ ] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
+* - [x] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section [#224} (https://github.com/punchcard-cms/punchcard/issues/224)
 * - [ ] A way to recall a submission for approval 
 * - [x] Saving a revision without sending into workflow [#221] (https://github.com/punchcard-cms/punchcard/issues/221)
 
 ## Approval - Miranda
-* - [ ] The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
+* - [ ] The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed. [#244] (https://github.com/punchcard-cms/punchcard/issues/224) for diff
 * - [ ] Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
 * - [ ] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
 * - [ ] If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
