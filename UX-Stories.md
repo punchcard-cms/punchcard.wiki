@@ -11,7 +11,7 @@
 ## Login - Nick
 * - [x] Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
 * - [x] Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149) + [#167](https://github.com/punchcard-cms/punchcard/issues/167)
-* - [x] Request access [#206](https://github.com/punchcard-cms/punchcard/issues/206)
+* - [x] Request access [#206](https://github.com/punchcard-cms/punchcard/issues/206) + [#207](https://github.com/punchcard-cms/punchcard/issues/207)
 * - [ ] Failed login (no error message)
 
 ## Create content - Nick
