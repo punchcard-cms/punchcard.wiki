@@ -41,7 +41,7 @@
 
 ## Users - Miranda
 * Send email to new users that are created
-* Edit + Delete current don't work (bug)
+* Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
 * Users shouldn't be able to edit themselves
 * How are the roles defined & created?
 * How does a user know what role is best for that user? Can we display what each role does?
