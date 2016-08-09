@@ -31,7 +31,7 @@
   * Need a way to see the "status" of a piece of content (draft, submitted for approval, approved)
 
 ## Revisions - Miranda
-* - [ ] Discuss the locking content on content
+* - [ ] Discuss the locking content on content [170] (https://github.com/punchcard-cms/punchcard/issues/170)
 * - [ ]  How can we can the revision history / conversation not get lost when you make a new revision?
 * - [ ] What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content?
 * - [ ] If you create a revision but make no edits - should the save and publish option not be available?
