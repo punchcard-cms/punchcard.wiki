@@ -10,7 +10,7 @@
 
 ## Login - Nick
 * - [x] Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
-* - [x] Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149)
+* - [x] Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149) + [#167](https://github.com/punchcard-cms/punchcard/issues/167)
 * - [ ] Request access
 * - [ ] Failed login (no error message)
 
