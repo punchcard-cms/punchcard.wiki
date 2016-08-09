@@ -36,12 +36,15 @@
 * If you create a revision but make no edits - should the save and publish option not be available?
 * When you create a new revision, what revision of the content does it use?
 * DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
+* A way to recall a submission for approval 
 
 ## Approval - Miranda
 * The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
 * Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
 * As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
 * If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
+* Need an approval log or area for approvers to approve and review items
+* Need a way to keep track of comments across revisions
 
 ## Users - Miranda
 * Send email to new users that are created
