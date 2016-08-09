@@ -1,5 +1,5 @@
 ## General - Nick
-* Wayfinding
+* - [ ] Wayfinding
   * Let user know they are logged in (display name in header)
   * Make sure user knows what page/section they are on (breadcrumbs, affordance on main nav)
 * Messaging (alerts around content related to user)
