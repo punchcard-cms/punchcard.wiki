@@ -54,5 +54,7 @@
 * How does a user know what role is best for that user? Can we display what each role does?
 * Username of item creator should show up in content list so everyone can see who created what item
 * Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
+* Will users from different teams exist in different orgs/groups/depts within the CMS?
+* What types of content will users from different teams be able to see? Will all users be able to see everything?
 
 
