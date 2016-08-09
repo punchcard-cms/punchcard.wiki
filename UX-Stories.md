@@ -33,16 +33,23 @@
 * Discuss the locking content on content
 * How can we can the revision history / conversation not get lost when you make a new revision?
 * What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content?
+* If you create a revision but make no edits - should the save and publish option not be available?
+* When you create a new revision, what revision of the content does it use?
+* DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section
 
 ## Approval - Miranda
 * The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
 * Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
-* As an approver or content creator, how do you know if their is a change to your content? (dashboard?)
+* As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
 * If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
 
 ## Users - Miranda
 * Send email to new users that are created
-* Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
+* Edit + Delete current don't work (bug)
 * Users shouldn't be able to edit themselves
 * How are the roles defined & created?
 * How does a user know what role is best for that user? Can we display what each role does?
+* Username of item creator should show up in content list so everyone can see who created what item
+* Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
+
+
