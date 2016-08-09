@@ -9,7 +9,8 @@
 * Should we be more specific for the "Date" column? Maybe "Last edited" or something.
 
 ## Login - Nick
-* Forgot password
+* Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
+* Receive an email when I am added to Punchcard [#149](https://github.com/punchcard-cms/punchcard/issues/149)
 * Request access
 * Failed login (no error message)
 
