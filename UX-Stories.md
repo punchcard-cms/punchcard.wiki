@@ -23,6 +23,7 @@
 * - [ ] What happens to content once it goes into the approval workflow? Does it lock? Can you pull that content back?
 * - [ ] Where can you see a list of all the content you are currently working on? (dashboard?)
 * - [ ] Do we need a place to comment for each create/edit of content?
+* - [x] Add character limits on form elements [#193](https://github.com/punchcard-cms/punchcard/issues/193)
 
 ## Edit content - Nick
 * - [ ] Content type history
@@ -48,8 +49,7 @@
 
 ## Users - Miranda
 * - [ ] Send email to new users that are created
-* - [ ] Edit + Delete current don't work (bug)
-* - [ ] Users shouldn't be able to edit themselves
+* - [ ] Users shouldn't be able to edit themselves [#163](https://github.com/punchcard-cms/punchcard/issues/163) - might need to update this story with this issue
 * - [ ] How are the roles defined & created?
 * - [ ] How does a user know what role is best for that user? Can we display what each role does?
 * - [ ] Username of item creator should show up in content list so everyone can see who created what item
