@@ -1,4 +1,4 @@
-## General
+## General - Nick
 * Wayfinding
   * Let user know they are logged in (display name in header)
   * Make sure user knows what page/section they are on (breadcrumbs, affordance on main nav)
@@ -8,12 +8,12 @@
 * Date format could be more human readable (Thu Jul 28 2016 20:12)
 * Should we be more specific for the "Date" column? Maybe "Last edited" or something.
 
-## Login
+## Login - Nick
 * Forgot password
 * Request access
 * Failed login (no error message)
 
-## Create content
+## Create content - Nick
 * Content types list (provide more context and allows users to perform their tasks from this screen. what could the user do here, without having to drill down another level)
 * Content form
   * What should the hierarchy be on this page? Currently the main form and the sunrise/sunset portion share equal weight. Is that right? What happens with more complex content types.
@@ -23,23 +23,23 @@
 * Where can you see a list of all the content you are currently working on? (dashboard?)
 * Do we need a place to comment for each create/edit of content?
 
-## Edit content
+## Edit content - Nick
 * Content type history
   * What is the order here? Hard to understand what is the "correct" version.
   * Need a way to see the "status" of a piece of content (draft, submitted for approval, approved)
 
-## Revisions
+## Revisions - Miranda
 * Discuss the locking content on content
 * How can we can the revision history / conversation not get lost when you make a new revision?
 * What happens when something is approved, does that content and all the revisions for it change in someway? Can you still edit it? Does that become a new "revision" or a new piece of content?
 
-## Approval
+## Approval - Miranda
 * The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed.
 * Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
 * As an approver or content creator, how do you know if their is a change to your content? (dashboard?)
 * If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
 
-## Users
+## Users - Miranda
 * Send email to new users that are created
 * Edit + Delete current don't work (bug)
 * Users shouldn't be able to edit themselves
