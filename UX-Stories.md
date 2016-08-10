@@ -29,7 +29,7 @@
 * - [ ] Content type history
   * What is the order here? Hard to understand what is the "correct" version.
   * Need a way to see the "status" of a piece of content (draft, submitted for approval, approved)
-* - [ ] Need a warning when you leave a page with content you entered that was not “saved”
+* - [x] Need a warning when you leave a page with content you entered that was not “saved” [#241](https://github.com/punchcard-cms/punchcard/issues/241)
 
 ## Revisions - Miranda
 * - [x] Discuss the locking content on content [#170] (https://github.com/punchcard-cms/punchcard/issues/170)
