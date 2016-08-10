@@ -44,7 +44,7 @@
 ## Approval - Miranda
 * - [ ] The approve screen needs some work. Discuss having a way to display the "diff" between what was already their and what was changed. [#244] (https://github.com/punchcard-cms/punchcard/issues/224) for diff
 * - [ ] Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"?
-* - [ ] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?)
+* - [x] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?) Content creator: [#171] (https://github.com/punchcard-cms/punchcard/issues/171) Approver/editor: [#172] (https://github.com/punchcard-cms/punchcard/issues/172)
 * - [ ] If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder)
 * - [ ] Need an approval log or area for approvers to approve and review items
 * - [ ] Need a way to keep track of comments across revisions
