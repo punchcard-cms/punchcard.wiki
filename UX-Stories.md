@@ -47,7 +47,7 @@
 * - [x] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?) Content creator: [#171] (https://github.com/punchcard-cms/punchcard/issues/171) Approver/editor: [#172] (https://github.com/punchcard-cms/punchcard/issues/172)
 * - [x] If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder) [#235] (https://github.com/punchcard-cms/punchcard/issues/235)
 * - [x] Need an approval log or area for approvers to approve and review items - connected to [#233] (https://github.com/punchcard-cms/punchcard/issues/233)
-* - [ ] Need a way to keep track of comments across revisions
+* - [x] Need a way to keep track of comments across revisions - see issue created for Content Creator [#223] (https://github.com/punchcard-cms/punchcard/issues/223)
 
 ## Users - Miranda
 * - [ ] Send email to new users that are created
