@@ -54,7 +54,7 @@
 * - [ ] Users shouldn't be able to edit themselves [#163](https://github.com/punchcard-cms/punchcard/issues/163) - might need to update this story with this issue
 * - [ ] How are the roles defined & created?
 * - [ ] How does a user know what role is best for that user? Can we display what each role does?
-* - [ ] Username of item creator should show up in content list so everyone can see who created what item
+* - [x] Username of item creator should show up in content list so everyone can see who created what item - linking to existing story about displaying content creator's email - could potentially be one and the same, or added to that issue [#234] (https://github.com/punchcard-cms/punchcard/issues/234)
 * - [x] Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
 * - [ ] Will users from different teams exist in different orgs/groups/depts within the CMS?
 * - [ ] What types of content will users from different teams be able to see? Will all users be able to see everything?
