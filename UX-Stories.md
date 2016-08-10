@@ -22,7 +22,7 @@
   * Discuss + explore: Save vs Save and continue (autosave) vs Ready to publish (publish could happen here as well as the revisions list view)
 * - [ ] What happens to content once it goes into the approval workflow? Does it lock? Can you pull that content back?
 * - [x] Where can you see a list of all the content you are currently working on? (dashboard?) [#228](https://github.com/punchcard-cms/punchcard/issues/228)
-* - [ ] Do we need a place to comment for each create/edit of content?
+* - [x] Do we need a place to comment for each create/edit of content? [#232](https://github.com/punchcard-cms/punchcard/issues/232)
 * - [x] Add character limits on form elements [#193](https://github.com/punchcard-cms/punchcard/issues/193)
 
 ## Edit content - Nick
