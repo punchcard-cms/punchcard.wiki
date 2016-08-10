@@ -5,8 +5,8 @@
 * - [x] Messaging (alerts around content related to user) [#171](https://github.com/punchcard-cms/punchcard/issues/171) + [#172](https://github.com/punchcard-cms/punchcard/issues/172)
 * - [x] First time user experience (what do I do?) [#237](https://github.com/punchcard-cms/punchcard/issues/237)
 * - [x] Display user name of content creator/editor on all content [#234](https://github.com/punchcard-cms/punchcard/issues/234)
-* - [ ] Date format could be more human readable (Thu Jul 28 2016 20:12)
-* - [ ] Should we be more specific for the "Date" column? Maybe "Last edited" or something.
+* - [x] Date format could be more human readable (Thu Jul 28 2016 20:12) [#239](https://github.com/punchcard-cms/punchcard/issues/239)
+* - [x] Should we be more specific for the "Date" column? Maybe "Last edited" or something. [#239](https://github.com/punchcard-cms/punchcard/issues/239)
 
 ## Login - Nick
 * - [x] Forgot password [#148](https://github.com/punchcard-cms/punchcard/issues/148)
