@@ -46,7 +46,7 @@
 * - [x] Approval actions: Approve / Reject - is that the only actions we need? "Request revisions"? "Comment"? [#233] (https://github.com/punchcard-cms/punchcard/issues/233) - Connected this to the approval screen/UI issue #233.
 * - [x] As an approver or content creator, how do you know if there is a change to your content? (dashboard? notifications?) Content creator: [#171] (https://github.com/punchcard-cms/punchcard/issues/171) Approver/editor: [#172] (https://github.com/punchcard-cms/punchcard/issues/172)
 * - [x] If a piece of content is waiting for approval, can you notify the "approver" again? (send reminder) [#235] (https://github.com/punchcard-cms/punchcard/issues/235)
-* - [ ] Need an approval log or area for approvers to approve and review items
+* - [x] Need an approval log or area for approvers to approve and review items - connected to [#233] (https://github.com/punchcard-cms/punchcard/issues/233)
 * - [ ] Need a way to keep track of comments across revisions
 
 ## Users - Miranda
