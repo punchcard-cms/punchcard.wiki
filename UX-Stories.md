@@ -38,7 +38,7 @@
 * - [x] If you create a revision but make no edits - should the save and publish option not be available? - seems to be related to issue [#221] (https://github.com/punchcard-cms/punchcard/issues/221) - where it addresses saving a revision, sending a revision into a workflow or canceling the creation of a revision.
 * - [ ] When you create a new revision, what revision of the content does it use?
 * - [x] DIFF - compare revisions and edits in content (like GitHub does) - also listed under Approval section [#224] (https://github.com/punchcard-cms/punchcard/issues/224)
-* - [ ] A way to recall a submission for approval 
+* - [x] A way to recall a submission for approval [#230] (https://github.com/punchcard-cms/punchcard/issues/230)
 * - [x] Saving a revision without sending into workflow [#221] (https://github.com/punchcard-cms/punchcard/issues/221)
 
 ## Approval - Miranda
