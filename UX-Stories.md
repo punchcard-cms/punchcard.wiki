@@ -52,7 +52,7 @@
 ## Users - Miranda
 * - [x] Send email to new users that are created - Core Developer Issue [#149] (https://github.com/punchcard-cms/punchcard/issues/149)
 * - [ ] Users shouldn't be able to edit themselves [#163](https://github.com/punchcard-cms/punchcard/issues/163) - might need to update this story with this issue
-* - [ ] How are the roles defined & created?
+* - [x] How are the roles defined & created? - May need to add to this user admin issue [#163] (https://github.com/punchcard-cms/punchcard/issues/163)
 * - [ ] How does a user know what role is best for that user? Can we display what each role does?
 * - [x] Username of item creator should show up in content list so everyone can see who created what item - linking to existing story about displaying content creator's email - could potentially be one and the same, or added to that issue [#234] (https://github.com/punchcard-cms/punchcard/issues/234)
 * - [x] Edit + Delete current don't work (bug) [#166](https://github.com/punchcard-cms/punchcard/issues/166)
