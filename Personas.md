@@ -25,4 +25,8 @@ A person who is a user of the Punchcard CMS system and has full privileges to co
 
 ## Content Creator
 
-A person who uses Punchcard to enter, edit and delete data. The Content Creator accesses and interacts with Punchcard through a browser and has limited permissions.
+An individual who is using Punchcard to enter, edit and delete data. The Content Creator accesses and interacts with Punchcard through a browser and has limited permissions.
+
+## Content Approver
+
+An individual who is responsible for reviewing content revisions and either approving or rejecting the revisions. The Content Approver accesses and interacts with Punchcard through a browser and has limited permissions.
