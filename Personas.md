@@ -11,6 +11,10 @@ A person who works on the core Punchcard CMS
 
 A person who works on projects inside the Punchcard CMS ecosystem
 
+## Application Developer (AppDev)
+
+A person who is responsible for consuming content from a Punchcard instance in a separate application
+
 ## Implementor
 
 A person who is responsible for standing up and maintaining a Punchcard instance.
