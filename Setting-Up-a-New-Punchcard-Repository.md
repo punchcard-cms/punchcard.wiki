@@ -1,3 +1,4 @@
+- Create github repository
 - Set up an awesome new Node module using `npm init`
   - Make sure `punchcard-cms` is a keyword
   - Make sure license is `Apache-2.0`
@@ -18,13 +19,28 @@
 - Add Git Hooks to follow our commit conventions
   - Run `npm i ghooks punchcard-commit-msg --save-dev`
   - Add `config.ghooks.commit-msg` to `package.json` and set it to `punchcard-commit-msg`
-- Set up [Semantic Release](https://github.com/semantic-release/semantic-release)
+  - This should now be in your `package.json` file:
+  ```
+  "config": {
+    "ghooks": {
+      "commit-msg": "punchcard-commit-msg"
+    }
+  }
+  ```
+- Set up [Semantic Release](https://github.com/semantic-release/semantic-release#setup)
   - Follow general Semantic Release instructions
     - Using `Travis CI`
     - Do not create a `.travis.yml` file (that'll happen later)
   - Run `npm i punchcard-semantic-release --save-dev` to install Punchcard's Semantic Release configuration
     - Add `release.analyzeCommits` to `package.json and set it to `punchcard-semantic-release/analyze`
     - Add `release. generateNotes ` to `package.json and set it to `punchcard-semantic-release/notes `
+    - This should now be in your `package.json` file:
+    ```
+    "release": {
+      "analyzeCommits": "punchcard-semantic-release/analyze",
+      "generateNotes": "punchcard-semantic-release/notes"
+    }
+    ```
 - Set up testing and code coverage
   - Run `npm i ava tap-diff nyc coveralls eslint eslint-config-punchcard --save-dev`
   -  Add [ESLint Configuration](http://eslint.org/) files
@@ -52,6 +68,7 @@
   - Set `branches.except` to `/^v\d+\.\d+\.\d+$/`
   - Set `notifications.email` to `false`
 - Run `greenkeeper enable` to set up [Greenkeeper](https://greenkeeper.io/)
+  - *You _must_ have `git remote origin` set to the canonical repository
 - Set up Travis for CI/CD
   - Go to [Travis](https://travis-ci.org/) and enable Travis for the repository
   - Configure the [Travis Slack integration](https://slack.com/apps/A0F81FP4N-travis-ci) using the "Encrypting your credentials" setup instructions
