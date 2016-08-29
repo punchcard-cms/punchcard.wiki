@@ -4,6 +4,7 @@
 
 - [Personas](https://github.com/punchcard-cms/punchcard/wiki/Personas)
 - [Local Development Environment](https://github.com/punchcard-cms/punchcard/wiki/Setting-Up-a-New-Punchcard-Repository)
+- [Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/Label-Style-Guide)
 
 **Architecture Planning**
 
