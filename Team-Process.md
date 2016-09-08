@@ -44,17 +44,18 @@ Once an issue is ready for other members of the Punchcard team to look at and be
 
 Backlog Grooming is a 30 minute meeting that happens 16:30-17:00 Eastern. During Backlog Grooming, the team goes through our [New Issues](#new-issues), determines if issues labeled `consumable` can be [sized](#size) and moved in to the [Backlog](#backlog), and issues in the backlog are prioritized. Time permitting, issues in `New Issues` that have neither the `stub` nor the `consumable` label are reviewed to see if either of those labels need to be applied.
 
+### Demo
+
+Demo is a 60 minute meeting that happens 14:00-15:00 Eastern at the beginning of each [sprint](#sprint). During Demo, the team goes over the issues they've completed the previous sprint, walking the team through their work. This provides all team members the ability to see everyone's work from the previous sprint.
+
+### Retrospective
+
+Retrospective is a 60 minute meeting that happens 15:00-16:00 Eastern at the beginning of each [sprint](#sprint). During Retrospective, we discuss how the previous sprint went; things we would like to continue doing, things that did not go as expected, things about our process we'd like to improve upon moving forward. These are [blameless meetings](https://codeascraft.com/2012/05/22/blameless-postmortems/), designed to be open and honest without fear of repercussion, to allow the team and the project to grow in a healthy and sustainable manner.
+
 ### Sprint Planning
 
 Sprint Planning is a 60 minute meeting that happens 16:00-17:00 Eastern at the beginning of each [sprint](#sprint). During Sprint Planning, the team goes through the [Backlog](#backlog), assigning issues to one or more individuals to complete, adding those issues to a sprint, and moving those issues in to [Todo](#todo).
 
-### Demo
-
-Demo is a 60 minute meeting that happens 10:00-11:00 Eastern at the beginning of each [sprint](#sprint). During Demo, the team goes over the issues they've completed the previous sprint, walking the team through their work. This provides all team members the ability to see everyone's work from the previous sprint.
-
-### Retrospective
-
-Retrospective is a 60 minute meeting that happens 14:00-15:0010:00-11:00 Eastern at the beginning of each [sprint](#sprint). During Retrospective, we discuss how the previous sprint went; things we would like to continue doing, things that did not go as expected, things about our process we'd like to improve upon moving forward. These are [blameless meetings](https://codeascraft.com/2012/05/22/blameless-postmortems/), designed to be open and honest without fear of repercussion, to allow the team and the project to grow in a healthy and sustainable manner.
 
 ## Terminology
 
