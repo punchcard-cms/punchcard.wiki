@@ -6,7 +6,7 @@ The core Punchcard team's process takes inspiration from various Agile methods. 
 
 ### New Issues
 
-The issue lifecycle starts at our Kanban Board. All new [issues](https://github.com/punchcard-cms/punchcard/issues) that get created start in the `New Issues` [pipeline](#pipeline). Issues that do not follow our [Issue Guidelines](https://github.com/punchcard-cms/punchcard/blob/master/CONTRIBUTING.md#issue-guidelines) are labeled with the `stub` label. Once an issue meets our issue guidelines, as agreed upon by two or more non-authoring Punchcard team members, the `stub` label is replaced with the `consumable` label. During the next [backlog grooming](#backlog-grooming) session, Punchcard team members will evaluate new issues labeled `consumable`, [size](#size) them, and add them to the `Backlog` pipeline.
+All new [issues](https://github.com/punchcard-cms/punchcard/issues) that get created start in the `New Issues` [pipeline](#pipeline). Issues that do not follow our [Issue Guidelines](https://github.com/punchcard-cms/punchcard/blob/master/CONTRIBUTING.md#issue-guidelines) are labeled with the `stub` label. Once an issue meets our issue guidelines, as agreed upon by two or more non-authoring Punchcard team members, the `stub` label is replaced with the `consumable` label. During the next [backlog grooming](#backlog-grooming) session, Punchcard team members will evaluate new issues labeled `consumable`, [size](#size) them, and add them to the `Backlog` pipeline.
 
 ### Backlog
 
@@ -30,14 +30,14 @@ Once an issue is ready for other members of the Punchcard team to look at and be
 
 | Monday | Tuesday | Wednesday | Thursday | Friday |
 |:------:|:-------:|:---------:|:--------:|:------:|
-|   -    |    -    | R, D, SP  |   BG     |        |
+|   -    |    -    | D, R, SP  |   BG     |        |
 |        |   BG    |           |   BG     |        |
 |        |   BG    |     -     |    -     |    -   |
 
 
 - **BG** - _Backlog Grooming_
-- **R** - _Retrospective_
 - **D** - _Demo_
+- **R** - _Retrospective_
 - **SP** - _Sprint Planning_
 
 ### Backlog Grooming
@@ -48,13 +48,13 @@ Backlog Grooming is a 30 minute meeting that happens 16:30-17:00 Eastern. During
 
 Sprint Planning is a 60 minute meeting that happens 16:00-17:00 Eastern at the beginning of each [sprint](#sprint). During Sprint Planning, the team goes through the [Backlog](#backlog), assigning issues to one or more individuals to complete, adding those issues to a sprint, and moving those issues in to [Todo](#todo).
 
-### Retrospective
-
-Retrospective is a 60 minute meeting that happens 10:00-11:00 Eastern at the beginning of each [sprint](#sprint). During Retrospective, we discuss how the previous sprint went; things we would like to continue doing, things that did not go as expected, things about our process we'd like to improve upon moving forward. These are [blameless meetings](https://codeascraft.com/2012/05/22/blameless-postmortems/), designed to be open and honest without fear of repercussion, to allow the team and the project to grow in a healthy and sustainable manner.
-
 ### Demo
 
-Demo is a 60 minute meeting that happens 14:00-15:00 Eastern at the beginning of each [sprint](#sprint). During Demo, the team goes over the issues they've completed the previous sprint, walking the team through their work. This provides all team members the ability to see everyone's work from the previous sprint.
+Demo is a 60 minute meeting that happens 10:00-11:00 Eastern at the beginning of each [sprint](#sprint). During Demo, the team goes over the issues they've completed the previous sprint, walking the team through their work. This provides all team members the ability to see everyone's work from the previous sprint.
+
+### Retrospective
+
+Retrospective is a 60 minute meeting that happens 14:00-15:0010:00-11:00 Eastern at the beginning of each [sprint](#sprint). During Retrospective, we discuss how the previous sprint went; things we would like to continue doing, things that did not go as expected, things about our process we'd like to improve upon moving forward. These are [blameless meetings](https://codeascraft.com/2012/05/22/blameless-postmortems/), designed to be open and honest without fear of repercussion, to allow the team and the project to grow in a healthy and sustainable manner.
 
 ## Terminology
 
