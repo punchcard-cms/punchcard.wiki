@@ -32,7 +32,7 @@ Once an issue is ready for other members of the Punchcard team to look at and be
 |:------:|:-------:|:---------:|:--------:|:------:|
 |   -    |    -    | R, D, SP  |   BG     |        |
 |        |   BG    |           |   BG     |        |
-|        |   BG    | 
+|        |   BG    |     -     |    -     |    -   |
 
 
 - **BG** - _Backlog Grooming_
@@ -70,7 +70,7 @@ An issue's `size` represents its relative _difficulty_ and _risk_, as compared t
 
 ### Sprint
 
-A `sprint` is a 2 week period of time in which the team [commits](#capacity) to getting certain issues completed. Constraining the working window to a short period of time allows the team to change direction quickly, as needed, ensure progress is made and iterated on rapidly, and provides a human-realistic period of time to plan in to the future. Planning longer than 2-3 sprints in to the future with meaningful fidelity becomes difficult with fast moving projects, so sprints allow teams to keep themselves honest with what they're able to deliver.
+A `sprint` is a 2 week period of time in which the team [commits](#capacity) to getting certain issues completed. Constraining the working window to a short period of time allows the team to change direction quickly, as needed, ensure progress is made and iterated on rapidly, and provides a human-realistic period of time to plan in to the future. Planning longer than 2-3 sprints in to the future with meaningful fidelity becomes difficult with fast moving projects, so sprints allow teams to keep themselves honest with what they're able to deliver. Our sprints start on Wednesdays and end on Tuesdays.
 
 ### Capacity
 
