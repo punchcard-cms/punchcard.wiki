@@ -3,7 +3,7 @@ Punchcard CMS User Personas
 
 Stubs for User Personas
 
-## Core Developer
+### Core Developer
 
 A person who works on the core Punchcard CMS
 
