@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?2d3e5eac-c651-4a83-8186-67dc2a76b788)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?9225e55d-a8de-4414-9bb6-b4724ace14bf)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
@@ -51,6 +51,7 @@ Issues that are necessary but less impactful for our users.
 * `technical debt`
 * `experience debt`
 * `tests`
+* `greenkeeper`
 
 ## Feedback
 
