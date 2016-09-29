@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?b616bfc5-19bd-42e7-b206-be95416022cd)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?e38fea14-7e74-4804-81b8-82d135df0123)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
@@ -34,6 +34,7 @@ Issues that affect a user's comprehension or overall enjoyment of Punchcard.
 * `microcopy`
 * `user experience`
 * `developer experience`
+* `performance`
 
 ## Environment
 
