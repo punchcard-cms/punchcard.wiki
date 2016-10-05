@@ -67,7 +67,7 @@ A `pipeline` is a representation of a step in the process towards completion. Pi
 
 ### Size
 
-An issue's `size` represents its relative _difficulty_ and _risk_, as compared to all of the other issues we have in our project. Difficulty is the amount of effort it will take to complete an issue. Risk is how likely this issue can be completed in a [sprint](#sprint). Risk can encompass such concepts as if all prerequisites can be met, if all required research can be completed, if the difficulty may change given unknowns before starting work, etc… Size is measured in _story points_, a unitless number. Size is _not_ a measurement of hours of work required to complete an issue.
+An issue's [`size`](#sizing) represents its relative _difficulty_ and _risk_, as compared to all of the other issues we have in our project. Difficulty is the amount of effort it will take to complete an issue. Risk is how likely this issue can be completed in a [sprint](#sprint). Risk can encompass such concepts as if all prerequisites can be met, if all required research can be completed, if the difficulty may change given unknowns before starting work, etc… Size is measured in _story points_, a unitless number. Size is _not_ a measurement of hours of work required to complete an issue.
 
 ### Sprint
 
@@ -76,3 +76,29 @@ A `sprint` is a 2 week period of time in which the team [commits](#capacity) to 
 ### Capacity
 
 Every individual participating in a [sprint](#sprint) has a maximum number of story points they are able to confidently accomplish in that given amount of time. When an individual is assigned an issue, they are `committing` to completing that in the given sprint, and the issue's [size](#size) is subtracted from their overall capacity. Capacity varies by individual, based on how much of a given sprint they can devote to completion of issues on their own. Individuals who spend a lot of time reviewing the work of others, like leads, or if someone is out for a period of time during a sprint, may have their capacity lowered. A baseline capacity of 21 should be used, and adjusted up or down as needed per individual per sprint.
+
+### Epic
+
+An `epic` track multiple issues together towards a desired outcome, independent of [sprint](#sprint). Epics should be labeled with the [epic label](https://github.com/punchcard-cms/punchcard/wiki/Label-Style-Guide#epic).
+
+## Sizing
+
+Stories are sized with story points which are a unitless measure of difficulty and risk based on the Fibonacci sequence.
+
+Difficulty is the amount of effort it will take to complete an issue, but not necessarily number of hours of work something may take. Something can be easy, just take a lot of time to do (going through all of Greenkeeper and merging PRs, for instance). Something can be difficult but take a short amount of time (dead-lifting a tonne).
+
+Risk is how likely it is that something that can be completed this sprint. So “I know this Node module exists and does what I need” is low risk. “I don’t know if this exists, and if it doesn’t, or doesn’t do what I need, that’s going to add a lot of effort to this story” is high risk. Risk also encapsulates research that may need to be done to get something accomplished
+
+**Size Descriptions and Examples**
+
+| Size | Description | Examples |
+|:------:|--------:|:----------|
+| 1    | Mindless work | Small copy updates |
+| 2    | Mindless work with a hint of difficulty or risk | A bunch of copy updates, a few updates to markup |
+| 3    | A smidgen of difficulty or risk | Small, well-defined enhancement to existing feature, with a few additional tests needed |
+| 5    | A little difficult or risky | Adding new functionality within a reliable system |
+| 8    | A little (more) difficulty and/or a little (more) risky | Developing a database schema, automating a new system |
+| 13   | Difficult or risky (or a combo) | Integration with a new critical system for the first time |
+| 21   | Very difficult or risky (or a combo) | Working with a well-known terrible third-party or investigating and implementing some new form of authentication |
+| 22+  | This is an [Epic](#epic) |
+
