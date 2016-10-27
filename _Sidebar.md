@@ -3,9 +3,12 @@
 **Working on Punchcard**
 
 - [Personas](https://github.com/punchcard-cms/punchcard/wiki/Personas)
-- [Punchcard Repo Setup](https://github.com/punchcard-cms/punchcard/wiki/Setting-Up-a-New-Punchcard-Repository)
 - [Team Process](https://github.com/punchcard-cms/punchcard/wiki/Team-Process)
 - [Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/Label-Style-Guide)
+
+**Org Maintenance**
+
+- [New Punchcard-CMS Repo Setup](https://github.com/punchcard-cms/punchcard/wiki/Setting-Up-a-New-Punchcard-Repository)
 
 **Architecture Planning**
 
