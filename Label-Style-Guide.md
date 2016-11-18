@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?ab534418-28e6-423e-ae3a-550cb5e5e7e8)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/punchcard-cms/punchcard/wiki/labels.png?0fdf5d29-74f3-45c1-848d-45b3c025e433)](https://github.com/punchcard-cms/punchcard/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
